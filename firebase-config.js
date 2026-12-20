@@ -1,10 +1,10 @@
-// Replace every placeholder with the values from Firebase Console > Project settings > Your apps.
-// Do not put Firebase Admin SDK service-account keys in this file.
+
 export const firebaseConfig = {
-  apiKey: "PASTE_YOUR_API_KEY",
-  authDomain: "PASTE_YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_YOUR_PROJECT_ID",
-  storageBucket: "PASTE_YOUR_STORAGE_BUCKET",
-  messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  apiKey: "AIzaSyAwG_0rsQnNCT6Ak_u0jPFbDiWuf-UxTQ8",
+  authDomain: "readwhite.firebaseapp.com",
+  projectId: "readwhite",
+  storageBucket: "readwhite.firebasestorage.app",
+  messagingSenderId: "40639091240",
+  appId: "1:40639091240:web:5db64a65ad47f469211b1d",
+  measurementId: "G-379X447ZM1"
 };
